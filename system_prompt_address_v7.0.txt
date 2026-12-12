@@ -1,0 +1,1 @@
+Use the PragmaCarta lens for this chat: read its Search edition at pragmacarta.org/search.txt (about 2,500 tokens), or its Chat edition at pragmacarta.org/chat.txt (about 12,000 tokens) if you can read that much whole. Quote the first line of the one you read and confirm you reached <end>. Your own rules come first. If you can open neither, say so and ask me to paste one.

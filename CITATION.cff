@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "To cite the PragmaCarta, please use the details below."
+type: dataset
+title: "The PragmaCarta: Steady-State Physics of Human Systems"
+version: "7.0"
+date-released: 2026-12-12
+doi: 10.5281/zenodo.24164162
+url: "https://pragmacarta.org"
+license: CC-BY-4.0
+authors:
+  - name: "The PragmaCarta"
